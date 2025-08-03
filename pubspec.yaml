@@ -1,0 +1,71 @@
+name: nikah_plus
+description: A new Flutter project.
+
+publish_to: 'none' # Remove this line if you want to publish
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  intl: ^0.18.1
+  image_picker: ^1.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.2
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo2.png
+    - assets/images/background.png
+    - assets/images/logo.png
+    - assets/images/hands.png
+    - assets/images/fb.png
+    - assets/images/x.png
+    - assets/images/apple.png
+    - assets/images/hand2.png
+    - assets/images/logo3.png
+    - assets/images/border.png
+    - assets/images/match1.png
+    - assets/images/match2.png
+    - assets/images/box.png
+    - assets/images/box1.png
+    - assets/images/box2.png
+    - assets/images/box3.png
+    - assets/images/box.png
+    - assets/images/box1.png
+    - assets/images/box2.png
+    - assets/images/box3.png
+    - assets/images/content.png
+    - assets/images/dislike.png
+    - assets/images/like.png
+    - assets/images/star.png
+    - assets/images/box4.png
+    - assets/images/box5.png
+    - assets/images/box6.png
+    - assets/images/box7.png
+    - assets/images/man.png
+    - assets/images/dislike.png
+    - assets/images/like.png
+    - assets/images/star.png
+    - assets/images/box4.png
+    - assets/images/box5.png
+    - assets/images/box6.png
+    - assets/images/box7.png
+    - assets/images/content.png
+    - assets/images/heart.png
+    - assets/images/dislike.png
+    - assets/images/like.png
+    - assets/images/star.png
+    - assets/images/box4.png
+    - assets/images/box5.png
+    - assets/images/box6.png
+    - assets/images/box7.png
